@@ -1,0 +1,134 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #e9ecef;
+}
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px gray;
+}
+
+.box h2 {
+    color: #2563eb;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.summary {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: #dbeafe;
+    padding: 15px;
+    width: 33.33%;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #1e40af;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.deleteBtn {
+    background-color: red;
+    padding: 7px;
+}
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+#message {
+    font-weight: bold;
+    color: green;
+}
+
+.box {
+    padding: 22px;
+}
+
+input {
+    box-sizing: border-box;
+}
+
+button {
+    font-size: 15px;
+}

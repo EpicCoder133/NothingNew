@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Expense Tracker</h1>
+        <p>Keep track of your money!</p>
+    </header>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Add New Transaction</h2>
+
+            <form id="myForm">
+
+                <label>Transaction Name</label>
+                <input type="text" id="name" placeholder="e.g. Grocery Shopping">
+
+                <label>Amount (PKR)</label>
+                <input type="number" id="amount" placeholder="Enter amount">
+
+                <label>Type</label>
+                <select id="type">
+                    <option value="">Select Type</option>
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <label>Category</label>
+                <select id="category">
+                    <option value="">Select Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Salary">Salary</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit">Add Transaction</button>
+
+            </form>
+
+            <p id="message"></p>
+        </div>
+
+        <div class="box">
+            <h2>My Financial Summary</h2>
+
+            <div class="summary">
+                <div class="card">
+                    <h3>Total Income</h3>
+                    <p id="income">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Expenses</h3>
+                    <p id="expense">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Current Balance</h3>
+                    <p id="balance">0</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2>Transaction History</h2>
+
+            <input type="text" id="search" placeholder="Search transactions...">
+
+            <select id="filter">
+                <option value="all">All Transactions</option>
+                <option value="income">Income Only</option>
+                <option value="expense">Expenses Only</option>
+            </select>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Type</th>
+                        <th>Category</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="transactionList">
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Expense Tracker Project | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
